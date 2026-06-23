@@ -15,8 +15,9 @@ A solução calcula:
 
 ## Arquivos da entrega
 
-- `JobMatch_AI_Projeto_Final_Colab.ipynb`: notebook principal para abrir no Google Colab.
-- `app_streamlit_jobmatch.py`: interface opcional em Streamlit.
+- `JobMatch_AI.ipynb`: notebook principal para abrir no Google Colab.
+- `app_streamlit_jobmatch.py`: interface em Streamlit: https://jobmatch-ai-projet.streamlit.app/
+-  `Video da Apresentação`:
 - `requirements.txt`: dependências do projeto.
 - `README_ENTREGA.md`: este guia de entrega.
 
